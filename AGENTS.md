@@ -145,6 +145,14 @@ Tests must cover behavior, not implementation details. Add or update tests when 
 
 Every GitHub Actions `uses:` reference must be pinned to a full commit SHA with the readable action version in an inline comment.
 
+## CI execution
+
+Run `bash scripts/ci.sh` for the complete importer CI contract, including
+dependency installation, typecheck, tests, build, package validation and a
+non-publishing package dry run. `.github/workflows/ci.yml` executes that
+repository-owned script on GitHub-hosted Linux runners with read-only access.
+No Prow, GCP credentials or private runner is required.
+
 ## Contribution workflow
 
 1. Read `README.md`, this file, and the source files relevant to the requested behavior.
